@@ -4,8 +4,7 @@ Welcome to my personal portfolio website!
 This project showcases my work, skills, and passion for building modern web applications.
 
 🌐 **Live Website:**  
-https://nithin-nakka.github.io/
-
+(https://github.com/Nithin-nakka/nithin-nakka.github.io)
 ---
 
 ## 👨‍💻 About Me
@@ -67,7 +66,7 @@ https://github.com/Nithin-nakka/Amazon_Repository
 
 ## 📬 Contact Me
 
-- 📧 Email: yourrealemail@gmail.com  
+- 📧 Email: nithinnakka19@gmail.com  
 - 💼 LinkedIn: https://www.linkedin.com/in/nithin-nakka-5ab433296/  
 - 🐙 GitHub: https://github.com/Nithin-nakka  
 
@@ -83,9 +82,6 @@ This project helped me improve:
 
 ---
 
-## 📸 Preview
-
-![Portfolio Preview](./preview.png)
 
 ---
 
